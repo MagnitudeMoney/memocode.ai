@@ -12,7 +12,7 @@ API
 
 Memocode countersigns each payment with a memo of what the money was meant for—on existing card networks.
 
-LAUNCH January 1, 2027
+LAUNCH Q1, 2027
 
 ## FAQ
 
